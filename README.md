@@ -112,6 +112,6 @@ L11:
 Completed as group work by two students of CSE, BRAC University:
 
 - **Shimla Aktar** ([GitHub](https://github.com/shimla50), [LinkedIn](https://www.linkedin.com/in/shimla-aktar))
-- Lab partner
+- - **Fouzia Ahmed Reya** ([GitHub](https://github.com/FouziaAhmedReya))
 
 *Shared for learning and reference. If you are taking this course, please do your own work.*
